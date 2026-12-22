@@ -1,0 +1,14 @@
+# systemd *user* unit.
+[Unit]
+Description=GPU temperature-following fan (ESP32 over USB serial)
+
+[Service]
+Type=simple
+# sg dialout: makes sure the process has the dialout group (needed for the serial port).
+ExecStart=/usr/bin/sg dialout -c "exec %h/esp32-fan/venv/bin/python %h/esp32-fan/v100_fan_host.py"
+WorkingDirectory=%h/esp32-fan
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,5 @@
+{
+  "mode": "smooth",
+  "points": [[40, 15], [85, 100]],
+  "comment": "Default: same as prior hardcoded ESP32 curve (15%@40C linear to 100%@85C)"
+}

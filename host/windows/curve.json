@@ -1,0 +1,4 @@
+{
+  "points": [[40, 25], [55, 50], [65, 75], [75, 100]],
+  "comment": "PC case fans: 25% at <=40C, linear to 50% at 55C, 75% at 65C, 100% at >=75C. Edit and save; the host pushes it to the ESP32."
+}
